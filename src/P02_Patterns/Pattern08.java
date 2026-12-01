@@ -12,16 +12,15 @@ public class Pattern08 {
 	    */
 		int n=5;
 		
-		for(int row=1;row<=n;row++) {
-			//spaces
-			for(int col=1;col<=n-row;col++) {
-				System.out.print(" ");
-			}
-			//stars
-			for(int col=1;col<=row*2-1;col++) {
-				System.out.print("*");
-			}
-			System.out.println();
+		//Space
+		
+		for(int i=0;i<n;i++) {
+			//Space
+		
 		}
+		
+		//Starts
+		
+		//Space
 	}
 } 
