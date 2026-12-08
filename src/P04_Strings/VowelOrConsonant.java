@@ -4,7 +4,7 @@ import java.util.Scanner;
 
 public class VowelOrConsonant {
 	public static void main(String[] args) {
-		
+
 		Scanner scn = new Scanner(System.in);
 		
 		// Read character from user
